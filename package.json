@@ -1,0 +1,33 @@
+{
+    "name": "statistic_and_probability",
+    "version": "1.0.0",
+    "description": "statistics and probabilty lession in 11th grade",
+    "keywords": [
+        "statistics",
+        "probability"
+    ],
+    "homepage": "https://github.com/mohammad-mohammadi88/statisticsAndProbability#readme",
+    "bugs": {
+        "url": "https://github.com/mohammad-mohammadi88/statisticsAndProbability/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mohammad-mohammadi88/statisticsAndProbability.git"
+    },
+    "license": "ISC",
+    "author": "Mohammad Mohammadi",
+    "type": "module",
+    "main": "index.ts",
+    "scripts": {
+        "test": "echo \"test passed\"",
+        "dev": "tsx index.ts",
+        "build": "tsc",
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "tsx": "^4.20.6"
+    },
+    "devDependencies": {
+        "typescript": "^5.9.3"
+    }
+}
